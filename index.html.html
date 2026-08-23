@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="id">
+ <head><script>window["__codeletBootstrap__"]=JSON.parse('{"A":"A","B":"20260821-05-d0038b4","C":{"Abril Fatface":"YACgEZbkUVE,0","Alfa Slab One":"YACgEYS9sJU,0","Anton":"YACgEcYqQ-A,0","Archivo":"YAHO2-t-jNE,0","Arial":"YAGyDvJ_4Ts,0","Bebas Neue":"YACgESME5ew,0","Bricolage Grotesque":"YAFyMcdwzpc,0","Canva Sans":"YAFLd8sKbwc,2","Caveat":"YALBs2ploWQ,0","Comic Sans MS":"YAHO2VMiyZo,0","Cormorant Garamond":"YAFdJhX-538,0","Courier New":"YAGzXiGs0_8,0","DM Sans":"YAD1aU3sLnI,0","DM Serif Display":"YAD1aYG82rc,0","Forum":"YACgEcnnqB4,0","Fraunces":"YAEul-FRQw4,0","Georgia":"YAGzXkO0pEM,0","Helvetica Neue":"YAFcf6CtJfI,0","Impact":"YAFcfnjI7Vk,0","Inter":"YAFdJvSyp_k,3","Iowan Old Style":"YAGNIFa8j9o,0","Jacques Francois":"YAHO2a5g66Q,0","JetBrains Mono":"YAFdJksXcAk,0","Libre Baskerville":"YACgEUFdPdA,0","Manrope":"YAHO2b2feC4,0","Merriweather":"YACgEXvHxxs,0","Montserrat":"YADLjI9qxTA,0","Nunito":"YACgEX8C5Gg,0","Oleo Script":"YACgEQQ14jI,0","Phantom Sans":"YAHO2E8Pb88,0","Playfair Display":"YACgEYmuCJE,0","Poppins":"YAFdJjbTu24,1","Press Start 2P":"YAFyGr-8pmQ,0","Quicksand":"YADWjpfPmdk,0","Raleway":"YACgEVg3xZg,0","Segoe UI":"YAHNdRD1Klw,0","Source Sans 3":"YAG4lO1Mj10,0","Spectral":"YAHO2rVUHIM,0","Times New Roman":"YAGzXW3gftg,0","Times":"YAGzXW3gftg,0","Ubuntu":"YACgERDU--Q,0","Work Sans":"YAGXhLOKv44,0","Yellowtail":"YACgEYG4kG4,0","ui-monospace":"YADlN8CFZ8Q,0","ui-sans-serif":"YACkoN-xg4g,0"}}');</script><script src="/_sdk/50d846425a1e5082.telemetry_sdk.js" integrity="sha512-Otbex+ztlVbcEGql0rXGd/3E3ee/hqAntg6DeuUEMG6pIPbXGOSvZbFZVzknAXi1tH/itQ+ijEhOTr2aWj6CXg=="></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kuis Belajar Mengenal Hewan</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&amp;family=Fredoka:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    :root { --ink:#25415f; --green:#78c951; --cream:#fff9e8; --orange:#ff9b43; --blue:#55bce9; --pink:#ff6e9b; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:"DM Sans",sans-serif; color:var(--ink); overflow-x:hidden; }
+    .garden { min-height:calc(100 * min(var(--vh, 1vh), 1vh)); width:100%; position:relative; overflow:hidden; background:#c9f0ff; }
+    .garden:before { content:""; position:absolute; inset:0; opacity:.5; background:radial-gradient(circle at 15% 8%,#fff 0 2px,transparent 3px),radial-gradient(circle at 86% 20%,#fff 0 3px,transparent 4px); background-size:48px 48px,70px 70px; pointer-events:none; }
+    .grass { position:absolute; height:17%; bottom:0; width:100%; background:linear-gradient(#a6e377,#65bd53); border-radius:50% 50% 0 0 / 18% 18% 0 0; }
+    .screen { display:none; min-height:calc(100 * min(var(--vh, 1vh), 1vh)); width:100%; position:relative; z-index:1; padding:26px 20px 54px; align-items:center; justify-content:center; }
+    .screen.active { display:flex; animation:enter .45s ease both; }
+    @keyframes enter { from { opacity:0; transform:translateY(12px) } to { opacity:1; transform:translateY(0) } }
+    .cloud { position:absolute; background:white; width:110px; height:34px; border-radius:40px; opacity:.9; }
+    .cloud:before,.cloud:after { content:""; position:absolute; background:white; border-radius:50%; }
+    .cloud:before { width:52px;height:52px;left:18px;bottom:11px }.cloud:after { width:40px;height:40px;right:15px;bottom:8px }
+    .cloud.one{top:8%;left:7%}.cloud.two{top:17%;right:6%;transform:scale(.7)}.cloud.three{top:65%;left:3%;transform:scale(.55)}
+    .leaf { position:absolute; font-size:44px; animation:float 3s ease-in-out infinite; }.leaf.a{right:8%;top:38%}.leaf.b{left:8%;bottom:17%;animation-delay:-1s}
+    @keyframes float {50%{transform:translateY(-11px) rotate(8deg)}}
+    .panel { width:min(100%,940px); position:relative; background:rgba(255,253,242,.96); border:6px solid #fff; border-radius:34px; box-shadow:0 15px 0 #86c874,0 21px 35px rgba(41,99,124,.2); padding:clamp(22px,4vw,46px); text-align:center; }
+    .kid-title { font-family:"Fredoka",sans-serif; line-height:1.02; letter-spacing:.02em; text-shadow:0 4px 0 rgba(255,255,255,.8); }
+    .small-kicker { font-weight:800; color:#4b9b45; letter-spacing:.12em; text-transform:uppercase; }
+    .action { border:0; border-radius:18px; padding:16px 24px; cursor:pointer; font:800 1rem "DM Sans",sans-serif; transition:transform .15s,filter .15s; box-shadow:0 6px 0 rgba(85,71,43,.22); }
+    .action:hover { transform:translateY(-2px); filter:brightness(1.04) }.action:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(85,71,43,.2)}
+    .action:focus-visible,.answer:focus-visible,input:focus-visible { outline:4px solid #245d9d; outline-offset:3px; }
+    .start { background:#ff9b43; color:white; min-width:220px; }
+    .next { background:#55bce9;color:white; }.try {background:#ffce55;color:#654a16}
+    .music { position:fixed; z-index:20; right:18px; top:18px; width:48px; height:48px; border:3px solid white; border-radius:50%; background:#ff6e9b; color:white; display:grid;place-items:center;cursor:pointer;box-shadow:0 4px 0 #c74b70; }
+    .animals { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; font-size:clamp(40px,7vw,76px); margin:20px auto; }.animals span{animation:bounce 1.8s ease-in-out infinite}.animals span:nth-child(2n){animation-delay:-.7s}
+    @keyframes bounce{50%{transform:translateY(-13px) rotate(5deg)}}
+    .guide { text-align:left; max-width:680px; margin:22px auto; display:grid;gap:11px; }.guide li{background:#f0fbef;padding:11px 15px;border-radius:14px;font-weight:700;list-style-position:inside}
+    .progress { display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px;font-weight:800;color:#538c52 }.dots{display:flex;gap:5px}.dot{height:10px;width:10px;background:#d8ebd2;border-radius:50%}.dot.on{background:#ff9b43}
+    .question-layout { display:grid;grid-template-columns:minmax(220px,.82fr) minmax(300px,1.18fr);gap:28px;align-items:center;text-align:left; }
+    .animal-photo { width:100%;height:310px;object-fit:cover;border-radius:26px;border:7px solid #fff;box-shadow:0 8px 0 #b4dfaa; }
+    .question { font-family:"Fredoka",sans-serif; margin:0 0 18px; line-height:1.12; }
+    .answers { display:grid;grid-template-columns:1fr 1fr;gap:12px }.answer{border:3px solid #d9edf0;background:white;color:#25415f;border-radius:16px;padding:14px;text-align:left;font:800 1rem "DM Sans";cursor:pointer;transition:.18s}.answer:hover{border-color:#55bce9;transform:translateY(-2px)}.answer.correct{background:#ddf6c9;border-color:#62bc55}.answer.wrong{background:#ffe0e8;border-color:#ff7396}
+    .feedback { display:none;margin-top:16px;padding:13px;border-radius:14px;font-weight:800;text-align:center }.feedback.show{display:block;animation:pop .3s ease both}.feedback.good{background:#dbf8ce;color:#398134}.feedback.bad{background:#ffe0e7;color:#b44868}@keyframes pop{from{transform:scale(.85);opacity:0}to{transform:scale(1);opacity:1}}
+    .question-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:15px}.hidden-action{visibility:hidden}
+    .burst { position:absolute; pointer-events:none; font-size:25px; animation:burst 1s ease-out forwards; }@keyframes burst{to{transform:translate(var(--x),var(--y)) rotate(180deg);opacity:0}}
+    .trophy {font-size:110px;filter:drop-shadow(0 8px 0 #e2a42d);animation:bounce 2s infinite}.scorebox{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:23px auto;max-width:640px}.score-item{padding:18px 8px;border-radius:18px;background:#edf9ed;font-weight:800}.score-number{display:block;font:700 2.2rem "Fredoka";color:#ff8f39}
+    .certificate{border:10px double #ffca50;background:#fffdf4;box-shadow:inset 0 0 0 8px #fff4c9;padding:36px;border-radius:24px}.name-input{border:0;border-bottom:3px dashed #78b8d5;background:transparent;max-width:340px;text-align:center;font:700 1.4rem "Fredoka";padding:8px;width:100%;color:#25415f}
+    @media(max-width:680px){.screen{padding:70px 14px 42px}.panel{padding:25px 18px;border-radius:26px}.question-layout{grid-template-columns:1fr;gap:18px}.animal-photo{height:210px}.answers{grid-template-columns:1fr}.scorebox{grid-template-columns:1fr 1fr}.question-actions{justify-content:center}.cloud{opacity:.6}}
+  </style>
+  <script src="/_sdk/b3bf9e8ac58e6ad6.data_sdk.js" type="text/javascript" integrity="sha512-otc1u9NYq9Ms5Jt//7vmhrrqR5CLPr8Jdgs6741gqniClfLMcfmC+jK/cKuQdhLv6G0esJ/FzaMS9tv0T/vj/Q=="></script>
+  <script src="/_sdk/a27879be4562f807.resizing_sdk.js" type="text/javascript" integrity="sha512-trcxRwz+QLrzK0Dqg95xqVRryR7WtWui2YopXyzOIr3WMde3j/xCRgT63/b/EAg7klDsAOuHzoRgoryhwm8QFw=="></script>
+ </head>
+ <body data-template-id="__page-root">
+  <div class="garden">
+   <div class="cloud one"></div>
+   <div class="cloud two"></div>
+   <div class="cloud three"></div>
+   <div class="leaf a">
+    🍃
+   </div>
+   <div class="leaf b">
+    🌿
+   </div>
+   <div class="grass"></div><button id="musicButton" class="music" type="button" aria-label="Nyalakan atau matikan musik"><i data-lucide="volume-2"></i></button>
+   <main aria-live="polite">
+    <section id="screen-cover" class="screen active" aria-labelledby="cover-title">
+     <div data-template-id="cover-panel" class="panel canva-panel">
+      <p data-template-id="cover-kicker" class="small-kicker canva-text"></p>
+      <h1 data-template-id="cover-title" class="kid-title canva-text"></h1>
+      <p data-template-id="cover-subtitle" class="canva-text font-bold max-w-xl mx-auto"></p>
+      <div class="animals" aria-hidden="true">
+       <span>🐱</span><span>🐰</span><span>🐘</span><span>🦁</span><span>🐵</span><span>🐦</span><span>🦋</span>
+      </div><button data-template-id="cover-start" class="action start canva-button" type="button" onclick="go('screen-guide')"></button>
+     </div>
+    </section>
+    <section id="screen-guide" class="screen" aria-labelledby="guide-title">
+     <div data-template-id="guide-panel" class="panel canva-panel">
+      <p data-template-id="guide-kicker" class="small-kicker canva-text"></p>
+      <h2 data-template-id="guide-title" class="kid-title canva-text"></h2>
+      <ol class="guide">
+       <li data-template-id="guide-1" class="canva-text"></li>
+       <li data-template-id="guide-2" class="canva-text"></li>
+       <li data-template-id="guide-3" class="canva-text"></li>
+       <li data-template-id="guide-4" class="canva-text"></li>
+       <li data-template-id="guide-5" class="canva-text"></li>
+       <li data-template-id="guide-6" class="canva-text"></li>
+       <li data-template-id="guide-7" class="canva-text"></li>
+       <li data-template-id="guide-8" class="canva-text"></li>
+      </ol><button data-template-id="guide-start" class="action start canva-button" type="button" onclick="go('screen-q1')"></button>
+     </div>
+    </section>
+    <section id="screen-q1" class="screen quiz-screen" aria-labelledby="q1-title">
+     <div data-template-id="q1-panel" class="panel canva-panel">
+      <div class="progress">
+       <span data-template-id="q1-progress" class="canva-text"></span>
+       <div class="dots" aria-hidden="true">
+        <i class="dot on"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i>
+       </div>
+      </div>
+      <div class="question-layout">
+       <img data-template-id="q1-image" class="animal-photo canva-image" loading="lazy">
+       <div>
+        <h2 data-template-id="q1-title" class="question canva-text"></h2>
+        <div class="answers">
+         <button data-template-id="q1-a" class="answer canva-button" onclick="answer(1,this,true)"></button><button data-template-id="q1-b" class="answer canva-button" onclick="answer(1,this,false)"></button><button data-template-id="q1-c" class="answer canva-button" onclick="answer(1,this,false)"></button><button data-template-id="q1-d" class="answer canva-button" onclick="answer(1,this,false)"></button>
+        </div>
+        <p id="feedback-1" class="feedback"></p>
+        <div class="question-actions">
+         <button data-template-id="q1-next" id="next-1" class="action next canva-button hidden-action" type="button" onclick="go('screen-q2')"></button>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section id="screen-q2" class="screen quiz-screen" aria-labelledby="q2-title">
+     <div data-template-id="q2-panel" class="panel canva-panel">
+      <div class="progress">
+       <span data-template-id="q2-progress" class="canva-text"></span>
+       <div class="dots" aria-hidden="true">
+        <i class="dot on"></i><i class="dot on"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i>
+       </div>
+      </div>
+      <div class="question-layout">
+       <img data-template-id="q2-image" class="animal-photo canva-image" loading="lazy">
+       <div>
+        <h2 data-template-id="q2-title" class="question canva-text"></h2>
+        <div class="answers">
+         <button data-template-id="q2-a" class="answer canva-button" onclick="answer(2,this,false)"></button><button data-template-id="q2-b" class="answer canva-button" onclick="answer(2,this,true)"></button><button data-template-id="q2-c" class="answer canva-button" onclick="answer(2,this,false)"></button><button data-template-id="q2-d" class="answer canva-button" onclick="answer(2,this,false)"></button>
+        </div>
+        <p id="feedback-2" class="feedback"></p>
+        <div class="question-actions">
+         <button data-template-id="q2-next" id="next-2" class="action next canva-button hidden-action" type="button" onclick="go('screen-q3')"></button>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section id="screen-q3" class="screen quiz-screen" aria-labelledby="q3-title">
+     <div data-template-id="q3-panel" class="panel canva-panel">
+      <div class="progress">
+       <span data-template-id="q3-progress" class="canva-text"></span>
+       <div class="dots" aria-hidden="true">
+        <i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i>
+       </div>
+      </div>
+      <div class="question-layout">
+       <img data-template-id="q3-image" class="animal-photo canva-image" loading="lazy">
+       <div>
+        <h2 data-template-id="q3-title" class="question canva-text"></h2>
+        <div class="answers">
+         <button data-template-id="q3-a" class="answer canva-button" onclick="answer(3,this,true)"></button><button data-template-id="q3-b" class="answer canva-button" onclick="answer(3,this,false)"></button><button data-template-id="q3-c" class="answer canva-button" onclick="answer(3,this,false)"></button><button data-template-id="q3-d" class="answer canva-button" onclick="answer(3,this,false)"></button>
+        </div>
+        <p id="feedback-3" class="feedback"></p>
+        <div class="question-actions">
+         <button data-template-id="q3-next" id="next-3" class="action next canva-button hidden-action" type="button" onclick="go('screen-q4')"></button>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section id="screen-q4" class="screen quiz-screen" aria-labelledby="q4-title">
+     <div data-template-id="q4-panel" class="panel canva-panel">
+      <div class="progress">
+       <span data-template-id="q4-progress" class="canva-text"></span>
+       <div class="dots" aria-hidden="true">
+        <i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i>
+       </div>
+      </div>
+      <div class="question-layout">
+       <img data-template-id="q4-image" class="animal-photo canva-image" loading="lazy">
+       <div>
+        <h2 data-template-id="q4-title" class="question canva-text"></h2>
+        <div class="answers">
+         <button data-template-id="q4-a" class="answer canva-button" onclick="answer(4,this,false)"></button><button data-template-id="q4-b" class="answer canva-button" onclick="answer(4,this,false)"></button><button data-template-id="q4-c" class="answer canva-button" onclick="answer(4,this,true)"></button><button data-template-id="q4-d" class="answer canva-button" onclick="answer(4,this,false)"></button>
+        </div>
+        <p id="feedback-4" class="feedback"></p>
+        <div class="question-actions">
+         <button data-template-id="q4-next" id="next-4" class="action next canva-button hidden-action" type="button" onclick="go('screen-q5')"></button>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section id="screen-q5" class="screen quiz-screen" aria-labelledby="q5-title">
+     <div data-template-id="q5-panel" class="panel canva-panel">
+      <div class="progress">
+       <span data-template-id="q5-progress" class="canva-text"></span>
+       <div class="dots" aria-hidden="true">
+        <i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i>
+       </div>
+      </div>
+      <div class="question-layout">
+       <img data-template-id="q5-image" class="animal-photo canva-image" loading="lazy">
+       <div>
+        <h2 data-template-id="q5-title" class="question canva-text"></h2>
+        <div class="answers">
+         <button data-template-id="q5-a" class="answer canva-button" onclick="answer(5,this,true)"></button><button data-template-id="q5-b" class="answer canva-button" onclick="answer(5,this,false)"></button><button data-template-id="q5-c" class="answer canva-button" onclick="answer(5,this,false)"></button><button data-template-id="q5-d" class="answer canva-button" onclick="answer(5,this,false)"></button>
+        </div>
+        <p id="feedback-5" class="feedback"></p>
+        <div class="question-actions">
+         <button data-template-id="q5-next" id="next-5" class="action next canva-button hidden-action" type="button" onclick="go('screen-q6')"></button>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section id="screen-q6" class="screen quiz-screen" aria-labelledby="q6-title">
+     <div data-template-id="q6-panel" class="panel canva-panel">
+      <div class="progress">
+       <span data-template-id="q6-progress" class="canva-text"></span>
+       <div class="dots" aria-hidden="true">
+        <i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i>
+       </div>
+      </div>
+      <div class="question-layout">
+       <img data-template-id="q6-image" class="animal-photo canva-image" loading="lazy">
+       <div>
+        <h2 data-template-id="q6-title" class="question canva-text"></h2>
+        <div class="answers">
+         <button data-template-id="q6-a" class="answer canva-button" onclick="answer(6,this,false)"></button><button data-template-id="q6-b" class="answer canva-button" onclick="answer(6,this,false)"></button><button data-template-id="q6-c" class="answer canva-button" onclick="answer(6,this,true)"></button><button data-template-id="q6-d" class="answer canva-button" onclick="answer(6,this,false)"></button>
+        </div>
+        <p id="feedback-6" class="feedback"></p>
+        <div class="question-actions">
+         <button data-template-id="q6-next" id="next-6" class="action next canva-button hidden-action" type="button" onclick="go('screen-q7')"></button>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section id="screen-q7" class="screen quiz-screen" aria-labelledby="q7-title">
+     <div data-template-id="q7-panel" class="panel canva-panel">
+      <div class="progress">
+       <span data-template-id="q7-progress" class="canva-text"></span>
+       <div class="dots" aria-hidden="true">
+        <i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i>
+       </div>
+      </div>
+      <div class="question-layout">
+       <img data-template-id="q7-image" class="animal-photo canva-image" loading="lazy">
+       <div>
+        <h2 data-template-id="q7-title" class="question canva-text"></h2>
+        <div class="answers">
+         <button data-template-id="q7-a" class="answer canva-button" onclick="answer(7,this,true)"></button><button data-template-id="q7-b" class="answer canva-button" onclick="answer(7,this,false)"></button><button data-template-id="q7-c" class="answer canva-button" onclick="answer(7,this,false)"></button><button data-template-id="q7-d" class="answer canva-button" onclick="answer(7,this,false)"></button>
+        </div>
+        <p id="feedback-7" class="feedback"></p>
+        <div class="question-actions">
+         <button data-template-id="q7-next" id="next-7" class="action next canva-button hidden-action" type="button" onclick="go('screen-q8')"></button>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section id="screen-q8" class="screen quiz-screen" aria-labelledby="q8-title">
+     <div data-template-id="q8-panel" class="panel canva-panel">
+      <div class="progress">
+       <span data-template-id="q8-progress" class="canva-text"></span>
+       <div class="dots" aria-hidden="true">
+        <i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot"></i><i class="dot"></i>
+       </div>
+      </div>
+      <div class="question-layout">
+       <img data-template-id="q8-image" class="animal-photo canva-image" loading="lazy">
+       <div>
+        <h2 data-template-id="q8-title" class="question canva-text"></h2>
+        <div class="answers">
+         <button data-template-id="q8-a" class="answer canva-button" onclick="answer(8,this,false)"></button><button data-template-id="q8-b" class="answer canva-button" onclick="answer(8,this,true)"></button><button data-template-id="q8-c" class="answer canva-button" onclick="answer(8,this,false)"></button><button data-template-id="q8-d" class="answer canva-button" onclick="answer(8,this,false)"></button>
+        </div>
+        <p id="feedback-8" class="feedback"></p>
+        <div class="question-actions">
+         <button data-template-id="q8-next" id="next-8" class="action next canva-button hidden-action" type="button" onclick="go('screen-q9')"></button>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section id="screen-q9" class="screen quiz-screen" aria-labelledby="q9-title">
+     <div data-template-id="q9-panel" class="panel canva-panel">
+      <div class="progress">
+       <span data-template-id="q9-progress" class="canva-text"></span>
+       <div class="dots" aria-hidden="true">
+        <i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot"></i>
+       </div>
+      </div>
+      <div class="question-layout">
+       <img data-template-id="q9-image" class="animal-photo canva-image" loading="lazy">
+       <div>
+        <h2 data-template-id="q9-title" class="question canva-text"></h2>
+        <div class="answers">
+         <button data-template-id="q9-a" class="answer canva-button" onclick="answer(9,this,false)"></button><button data-template-id="q9-b" class="answer canva-button" onclick="answer(9,this,true)"></button><button data-template-id="q9-c" class="answer canva-button" onclick="answer(9,this,false)"></button><button data-template-id="q9-d" class="answer canva-button" onclick="answer(9,this,false)"></button>
+        </div>
+        <p id="feedback-9" class="feedback"></p>
+        <div class="question-actions">
+         <button data-template-id="q9-next" id="next-9" class="action next canva-button hidden-action" type="button" onclick="go('screen-q10')"></button>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section id="screen-q10" class="screen quiz-screen" aria-labelledby="q10-title">
+     <div data-template-id="q10-panel" class="panel canva-panel">
+      <div class="progress">
+       <span data-template-id="q10-progress" class="canva-text"></span>
+       <div class="dots" aria-hidden="true">
+        <i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i>
+       </div>
+      </div>
+      <div class="question-layout">
+       <img data-template-id="q10-image" class="animal-photo canva-image" loading="lazy">
+       <div>
+        <h2 data-template-id="q10-title" class="question canva-text"></h2>
+        <div class="answers">
+         <button data-template-id="q10-a" class="answer canva-button" onclick="answer(10,this,false)"></button><button data-template-id="q10-b" class="answer canva-button" onclick="answer(10,this,false)"></button><button data-template-id="q10-c" class="answer canva-button" onclick="answer(10,this,true)"></button><button data-template-id="q10-d" class="answer canva-button" onclick="answer(10,this,false)"></button>
+        </div>
+        <p id="feedback-10" class="feedback"></p>
+        <div class="question-actions">
+         <button data-template-id="q10-next" id="next-10" class="action next canva-button hidden-action" type="button" onclick="finishQuiz()"></button>
+        </div>
+       </div>
+      </div>
+     </div>
+    </section>
+    <section id="screen-result" class="screen" aria-labelledby="result-title">
+     <div data-template-id="result-panel" class="panel canva-panel">
+      <div class="trophy" aria-hidden="true">
+       🏆
+      </div>
+      <h2 data-template-id="result-title" class="kid-title canva-text"></h2>
+      <p data-template-id="result-message" class="canva-text font-bold"></p>
+      <div class="scorebox">
+       <div data-template-id="total-box" class="score-item canva-card">
+        <span data-template-id="total-label" class="canva-text"></span><span id="total-score" class="score-number">10</span>
+       </div>
+       <div data-template-id="right-box" class="score-item canva-card">
+        <span data-template-id="right-label" class="canva-text"></span><span id="right-score" class="score-number">0</span>
+       </div>
+       <div data-template-id="wrong-box" class="score-item canva-card">
+        <span data-template-id="wrong-label" class="canva-text"></span><span id="wrong-score" class="score-number">0</span>
+       </div>
+      </div>
+      <p data-template-id="result-encourage" class="canva-text font-bold"></p>
+      <div class="animals" aria-hidden="true">
+       <span>🦁</span><span>🐘</span><span>🐰</span><span>⭐</span>
+      </div><button data-template-id="result-replay" class="action start canva-button" type="button" onclick="resetQuiz();go('screen-q1')"></button><button data-template-id="result-award" class="action try canva-button mt-3" type="button" onclick="go('screen-award')"></button>
+     </div>
+    </section>
+    <section id="screen-award" class="screen" aria-labelledby="award-title">
+     <div data-template-id="award-panel" class="panel certificate canva-panel">
+      <div class="trophy" aria-hidden="true">
+       🏆
+      </div>
+      <p data-template-id="award-kicker" class="small-kicker canva-text"></p>
+      <h2 data-template-id="award-title" class="kid-title canva-text"></h2>
+      <p data-template-id="award-text" class="canva-text font-bold"></p><label data-template-id="name-label" class="canva-text block mt-6 mb-2 font-bold" for="player-name"></label><input data-template-id="name-input" class="name-input canva-input" id="player-name" type="text" maxlength="40">
+      <p data-template-id="award-stars" class="canva-text mt-6"></p><button data-template-id="award-next" class="action next canva-button mt-5" type="button" onclick="go('screen-retry')"></button>
+     </div>
+    </section>
+    <section id="screen-retry" class="screen" aria-labelledby="retry-title">
+     <div data-template-id="retry-panel" class="panel canva-panel">
+      <div class="animals" aria-hidden="true">
+       <span>🐼</span><span>🦊</span><span>🐼</span>
+      </div>
+      <h2 data-template-id="retry-title" class="kid-title canva-text"></h2>
+      <p data-template-id="retry-text" class="canva-text font-bold max-w-lg mx-auto"></p><button data-template-id="retry-button" class="action start canva-button mt-6" type="button" onclick="resetQuiz();go('screen-q1')"></button><button data-template-id="retry-close" class="action try canva-button mt-3" type="button" onclick="go('screen-end')"></button>
+     </div>
+    </section>
+    <section id="screen-end" class="screen" aria-labelledby="end-title">
+     <div data-template-id="end-panel" class="panel canva-panel">
+      <div class="animals" aria-hidden="true">
+       <span>👋</span><span>🐘</span><span>🦁</span><span>🐰</span>
+      </div>
+      <h2 data-template-id="end-title" class="kid-title canva-text"></h2>
+      <p data-template-id="end-text" class="canva-text font-bold"></p><button data-template-id="end-home" class="action start canva-button mt-6" type="button" onclick="resetQuiz();go('screen-cover')"></button>
+     </div>
+    </section>
+   </main>
+  </div>
+  <script src="/_sdk/f344579cd2b2cf70.editing_sdk.js" integrity="sha512-bzdgmfJ/pl/acJqgk+LGvYwJbF03Y2d6f4oZHD96WjqTnvQUZBGVAQkTDRz+fyIMjVc+AXkpwFXqDYLeHDMLSw=="></script>
+  <script>
+    let score=0, answered={}, audioCtx=null, musicOn=false, musicTimer=null;
+    const goodText="🎉 Selamat! Jawaban Kamu Benar", badText="😢 Maaf, Jawaban Kamu Salah";
+
+    function go(id){ document.querySelectorAll(".screen").forEach(s=>s.classList.remove("active")); document.getElementById(id).classList.add("active"); window.scrollTo(0,0); clickSound(); }
+    function tone(freq,duration,type="sine",volume=.05,delay=0){
+      if(!audioCtx)return; const o=audioCtx.createOscillator(),g=audioCtx.createGain(); o.type=type;o.frequency.value=freq;g.gain.setValueAtTime(0,audioCtx.currentTime+delay);g.gain.linearRampToValueAtTime(volume,audioCtx.currentTime+delay+.02);g.gain.exponentialRampToValueAtTime(.001,audioCtx.currentTime+delay+duration);o.connect(g).connect(audioCtx.destination);o.start(audioCtx.currentTime+delay);o.stop(audioCtx.currentTime+delay+duration+.03);
+    }
+    function ensureAudio(){ if(!audioCtx)audioCtx=new (window.AudioContext||window.webkitAudioContext)(); if(audioCtx.state==="suspended")audioCtx.resume(); }
+    function clickSound(){ensureAudio();tone(520,.08,"triangle",.035)}
+    function successSound(){ensureAudio();tone(523,.18,"triangle",.06);tone(659,.18,"triangle",.06,.12);tone(784,.28,"triangle",.07,.24)}
+    function failSound(){ensureAudio();tone(330,.18,"sine",.045);tone(270,.25,"sine",.035,.12)}
+    function confetti(){
+      const host=document.querySelector(".screen.active .panel"); ["⭐","✨","🎉","🌟","💛"].forEach((x,i)=>{let e=document.createElement("span");e.className="burst";e.textContent=x;e.style.left="50%";e.style.top="42%";e.style.setProperty("--x",(Math.random()*360-180)+"px");e.style.setProperty("--y",(Math.random()*-270-20)+"px");host.appendChild(e);setTimeout(()=>e.remove(),1100);});
+    }
+    function answer(n,button,correct){
+      clickSound(); const feedback=document.getElementById("feedback-"+n), next=document.getElementById("next-"+n);
+      if(correct && !answered[n]){answered[n]=true;score++;button.classList.add("correct");feedback.textContent=goodText;feedback.className="feedback good show";successSound();confetti();}
+      else if(!correct){button.classList.add("wrong");feedback.textContent=badText;feedback.className="feedback bad show";failSound();}
+      next.classList.remove("hidden-action");
+    }
+    function finishQuiz(){document.getElementById("right-score").textContent=score;document.getElementById("wrong-score").textContent=10-score;go("screen-result");confetti();}
+    function resetQuiz(){score=0;answered={};document.querySelectorAll(".answer").forEach(b=>b.classList.remove("correct","wrong"));document.querySelectorAll(".feedback").forEach(f=>{f.textContent="";f.className="feedback"});document.querySelectorAll("[id^='next-']").forEach(b=>b.classList.add("hidden-action"));}
+    function playMusic(){ if(!musicOn)return; [392,494,587,494,440,523,659,523].forEach((n,i)=>tone(n,.32,"triangle",.018,i*.34)); musicTimer=setTimeout(playMusic,2900); }
+    document.getElementById("musicButton").addEventListener("click",()=>{ensureAudio();musicOn=!musicOn;clearTimeout(musicTimer);document.getElementById("musicButton").innerHTML=musicOn?'<i data-lucide="volume-2"></i>':'<i data-lucide="volume-x"></i>';lucide.createIcons();if(musicOn)playMusic();});
+    lucide.createIcons();
+  </script>
+ </body>
+</html>
